@@ -42,13 +42,13 @@ RevOps isn’t about adding more dashboards; it’s about tracking the right met
 ## How to Start RevOps Without a Big Team
 
 1. **Unify your billing and CRM data**
-    - Integrate Stripe with HubSpot (or your CRM) so finance, sales, and CS share one view.
+    - Integrate Stripe with HubSpot (or your CRM) so finance, sales, and CS share one view — see our [complete Stripe-to-HubSpot integration guide](/how_it_works/).
     - Tools like **Omniroo** automate this, syncing subscriptions, invoices, and usage data directly into your CRM.
 2. **Standardize your metrics**
     - Define what “active customer” or “churn” means in your company.
     - Consistency matters more than complexity.
 3. **Automate reporting**
-    - Create dashboards that update automatically.
+    - Create dashboards that update automatically — for retention metrics, here's [how to build a live NRR & GRR dashboard from Stripe + HubSpot](/blog/live-nrr-grr-dashboard-stripe-hubspot/).
     - Founders should never waste hours pulling numbers before a board meeting.
 4. **Align your teams**
     - Sales knows what marketing is promising.

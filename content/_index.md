@@ -4,7 +4,7 @@ title: Home
 
 {{< hero 
     headline="Empower SaaS Growth with Data"
-    sub_headline="Sync Stripe subscriptions into HubSpot deals pipeline — visualize and manage your subscription lifecycle, automate customer communications, and recover failed payments in real time."
+    sub_headline="Sync Stripe subscriptions into HubSpot deals pipeline — visualize and manage your subscription lifecycle, automate customer communications, and surface failed payments in real time so your team can recover them."
     primary_button_text="Get Started for Free"
     primary_button_url="https://app.omniroo.com/signup"
     secondary_button_text="View Demo"
